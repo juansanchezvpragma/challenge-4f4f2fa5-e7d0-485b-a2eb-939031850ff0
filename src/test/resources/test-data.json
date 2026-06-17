@@ -1,0 +1,9 @@
+{
+  "orders": [
+    {
+      "orderId": "123",
+      "productId": "456",
+      "quantity": 10
+    }
+  ]
+}
